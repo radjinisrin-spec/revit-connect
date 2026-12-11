@@ -1,0 +1,7 @@
+{
+  "name": "revit-connect",
+  "version": "1.0.0",
+  "description": "Guide pas à pas pour connecter Claude à Autodesk Revit : installe Node.js, le serveur MCP et le plugin Revit, règle les pannes connues, déclare le serveur à Claude et teste la connexion.",
+  "author": { "name": "NIS" },
+  "keywords": ["revit", "bim", "architecture", "mcp", "autodesk"]
+}

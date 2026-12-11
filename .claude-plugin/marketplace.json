@@ -1,0 +1,12 @@
+{
+  "name": "revit-connect",
+  "description": "Connecter Claude à Autodesk Revit pas à pas",
+  "owner": { "name": "NIS" },
+  "plugins": [
+    {
+      "name": "revit-connect",
+      "source": "./plugins/revit-connect",
+      "description": "Guide pas à pas pour connecter Claude à Revit 2020-2026 (Windows) avec le plugin gratuit mcp-servers-for-revit, sans rien installer au préalable."
+    }
+  ]
+}
